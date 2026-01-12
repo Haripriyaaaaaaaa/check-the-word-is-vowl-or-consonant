@@ -1,0 +1,1 @@
+# check-the-word-is-vowl-or-consonant
